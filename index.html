@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Cadre météo">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#1f1f1d">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="apple-touch-icon" sizes="152x152" href="icone-152.png">
+<link rel="apple-touch-icon" sizes="167x167" href="icone-167.png">
+<title>Cadre météo</title>
+<script>
+  // Numéro unique pour que Safari prenne toujours la dernière version
+  document.write('<link rel="stylesheet" href="style.css?v=' + new Date().getTime() + '">');
+</script>
+</head>
+<body>
+<div id="app"></div>
+<script>
+  document.write('<script src="app.js?v=' + new Date().getTime() + '"><\/script>');
+</script>
+</body>
+</html>
